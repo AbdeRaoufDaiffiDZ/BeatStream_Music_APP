@@ -1,0 +1,49 @@
+import 'dart:io';
+
+import 'package:file_picker/file_picker.dart';
+import 'package:flutter/material.dart';
+
+void showSnackBar(BuildContext context, String content) {
+  ScaffoldMessenger.of(context)
+    ..hideCurrentSnackBar()
+    ..showSnackBar(SnackBar(content: Text(content)));
+}
+
+Future<File?> pickAudio() async {
+  try {
+    final filePickerRes = await FilePicker.platform.pickFiles(
+      type: FileType.audio,
+    );
+
+    if (filePickerRes != null) {
+      return File(filePickerRes.files.first.xFile.path);
+    }
+    return null;
+  } catch (e) {
+    return null;
+  }
+}
+
+Future<File?> pickImage() async {
+  try {
+    final filePickRes = await FilePicker.platform.pickFiles(
+      type: FileType.image,
+    );
+
+    if (filePickRes != null) {
+      return File(filePickRes.files.first.xFile.path);
+    }
+    return null;
+  } catch (e) {
+    return null;
+  }
+}
+
+String colorToHex(Color color) {
+  return '${color.red.toRadixString(16).padLeft(2)}${color.green.toRadixString(16).padLeft(2)}${color.blue.toRadixString(16).padLeft(2)}';
+}
+
+Color hextToColor(String hex) {
+
+  return Color(int.parse(hex, radix: 16) + 0xFF000000);
+}
