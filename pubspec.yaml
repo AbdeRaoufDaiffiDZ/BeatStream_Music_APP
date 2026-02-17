@@ -42,7 +42,7 @@ dependencies:
   audio_waveforms: ^1.0.5
   just_audio: ^0.9.38
   hive: ^4.0.0-dev.2
-  isar_flutter_libs: ^4.0.0-dev.13
+  isar_flutter_libs: 
   path_provider: ^2.1.0
   just_audio_background: ^0.0.1-beta.12
   # flutter_launcher_icons: ^0.14.4
