@@ -1,0 +1,677 @@
+[
+    {
+        "label": "HTTPException",
+        "importPath": "fastapi",
+        "description": "fastapi",
+        "isExtraImport": true,
+        "detail": "fastapi",
+        "documentation": {}
+    },
+    {
+        "label": "Header",
+        "importPath": "fastapi",
+        "description": "fastapi",
+        "isExtraImport": true,
+        "detail": "fastapi",
+        "documentation": {}
+    },
+    {
+        "label": "HTTPException",
+        "importPath": "fastapi",
+        "description": "fastapi",
+        "isExtraImport": true,
+        "detail": "fastapi",
+        "documentation": {}
+    },
+    {
+        "label": "APIRouter",
+        "importPath": "fastapi",
+        "description": "fastapi",
+        "isExtraImport": true,
+        "detail": "fastapi",
+        "documentation": {}
+    },
+    {
+        "label": "Depends",
+        "importPath": "fastapi",
+        "description": "fastapi",
+        "isExtraImport": true,
+        "detail": "fastapi",
+        "documentation": {}
+    },
+    {
+        "label": "APIRouter",
+        "importPath": "fastapi",
+        "description": "fastapi",
+        "isExtraImport": true,
+        "detail": "fastapi",
+        "documentation": {}
+    },
+    {
+        "label": "Depends",
+        "importPath": "fastapi",
+        "description": "fastapi",
+        "isExtraImport": true,
+        "detail": "fastapi",
+        "documentation": {}
+    },
+    {
+        "label": "File",
+        "importPath": "fastapi",
+        "description": "fastapi",
+        "isExtraImport": true,
+        "detail": "fastapi",
+        "documentation": {}
+    },
+    {
+        "label": "Form",
+        "importPath": "fastapi",
+        "description": "fastapi",
+        "isExtraImport": true,
+        "detail": "fastapi",
+        "documentation": {}
+    },
+    {
+        "label": "UploadFile",
+        "importPath": "fastapi",
+        "description": "fastapi",
+        "isExtraImport": true,
+        "detail": "fastapi",
+        "documentation": {}
+    },
+    {
+        "label": "FastAPI",
+        "importPath": "fastapi",
+        "description": "fastapi",
+        "isExtraImport": true,
+        "detail": "fastapi",
+        "documentation": {}
+    },
+    {
+        "label": "jwt",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "jwt",
+        "description": "jwt",
+        "detail": "jwt",
+        "documentation": {}
+    },
+    {
+        "label": "declarative_base",
+        "importPath": "sqlalchemy.ext.declarative",
+        "description": "sqlalchemy.ext.declarative",
+        "isExtraImport": true,
+        "detail": "sqlalchemy.ext.declarative",
+        "documentation": {}
+    },
+    {
+        "label": "Column",
+        "importPath": "sqlalchemy",
+        "description": "sqlalchemy",
+        "isExtraImport": true,
+        "detail": "sqlalchemy",
+        "documentation": {}
+    },
+    {
+        "label": "TEXT",
+        "importPath": "sqlalchemy",
+        "description": "sqlalchemy",
+        "isExtraImport": true,
+        "detail": "sqlalchemy",
+        "documentation": {}
+    },
+    {
+        "label": "VARCHAR",
+        "importPath": "sqlalchemy",
+        "description": "sqlalchemy",
+        "isExtraImport": true,
+        "detail": "sqlalchemy",
+        "documentation": {}
+    },
+    {
+        "label": "ForeignKey",
+        "importPath": "sqlalchemy",
+        "description": "sqlalchemy",
+        "isExtraImport": true,
+        "detail": "sqlalchemy",
+        "documentation": {}
+    },
+    {
+        "label": "LargeBinary",
+        "importPath": "sqlalchemy",
+        "description": "sqlalchemy",
+        "isExtraImport": true,
+        "detail": "sqlalchemy",
+        "documentation": {}
+    },
+    {
+        "label": "Column",
+        "importPath": "sqlalchemy",
+        "description": "sqlalchemy",
+        "isExtraImport": true,
+        "detail": "sqlalchemy",
+        "documentation": {}
+    },
+    {
+        "label": "TEXT",
+        "importPath": "sqlalchemy",
+        "description": "sqlalchemy",
+        "isExtraImport": true,
+        "detail": "sqlalchemy",
+        "documentation": {}
+    },
+    {
+        "label": "VARCHAR",
+        "importPath": "sqlalchemy",
+        "description": "sqlalchemy",
+        "isExtraImport": true,
+        "detail": "sqlalchemy",
+        "documentation": {}
+    },
+    {
+        "label": "LargeBinary",
+        "importPath": "sqlalchemy",
+        "description": "sqlalchemy",
+        "isExtraImport": true,
+        "detail": "sqlalchemy",
+        "documentation": {}
+    },
+    {
+        "label": "Column",
+        "importPath": "sqlalchemy",
+        "description": "sqlalchemy",
+        "isExtraImport": true,
+        "detail": "sqlalchemy",
+        "documentation": {}
+    },
+    {
+        "label": "TEXT",
+        "importPath": "sqlalchemy",
+        "description": "sqlalchemy",
+        "isExtraImport": true,
+        "detail": "sqlalchemy",
+        "documentation": {}
+    },
+    {
+        "label": "VARCHAR",
+        "importPath": "sqlalchemy",
+        "description": "sqlalchemy",
+        "isExtraImport": true,
+        "detail": "sqlalchemy",
+        "documentation": {}
+    },
+    {
+        "label": "LargeBinary",
+        "importPath": "sqlalchemy",
+        "description": "sqlalchemy",
+        "isExtraImport": true,
+        "detail": "sqlalchemy",
+        "documentation": {}
+    },
+    {
+        "label": "create_engine",
+        "importPath": "sqlalchemy",
+        "description": "sqlalchemy",
+        "isExtraImport": true,
+        "detail": "sqlalchemy",
+        "documentation": {}
+    },
+    {
+        "label": "relationship",
+        "importPath": "sqlalchemy.orm",
+        "description": "sqlalchemy.orm",
+        "isExtraImport": true,
+        "detail": "sqlalchemy.orm",
+        "documentation": {}
+    },
+    {
+        "label": "relationship",
+        "importPath": "sqlalchemy.orm",
+        "description": "sqlalchemy.orm",
+        "isExtraImport": true,
+        "detail": "sqlalchemy.orm",
+        "documentation": {}
+    },
+    {
+        "label": "joinedload",
+        "importPath": "sqlalchemy.orm",
+        "description": "sqlalchemy.orm",
+        "isExtraImport": true,
+        "detail": "sqlalchemy.orm",
+        "documentation": {}
+    },
+    {
+        "label": "Session",
+        "importPath": "sqlalchemy.orm",
+        "description": "sqlalchemy.orm",
+        "isExtraImport": true,
+        "detail": "sqlalchemy.orm",
+        "documentation": {}
+    },
+    {
+        "label": "Session",
+        "importPath": "sqlalchemy.orm",
+        "description": "sqlalchemy.orm",
+        "isExtraImport": true,
+        "detail": "sqlalchemy.orm",
+        "documentation": {}
+    },
+    {
+        "label": "joinedload",
+        "importPath": "sqlalchemy.orm",
+        "description": "sqlalchemy.orm",
+        "isExtraImport": true,
+        "detail": "sqlalchemy.orm",
+        "documentation": {}
+    },
+    {
+        "label": "sessionmaker",
+        "importPath": "sqlalchemy.orm",
+        "description": "sqlalchemy.orm",
+        "isExtraImport": true,
+        "detail": "sqlalchemy.orm",
+        "documentation": {}
+    },
+    {
+        "label": "Base",
+        "importPath": "models.base",
+        "description": "models.base",
+        "isExtraImport": true,
+        "detail": "models.base",
+        "documentation": {}
+    },
+    {
+        "label": "Base",
+        "importPath": "models.base",
+        "description": "models.base",
+        "isExtraImport": true,
+        "detail": "models.base",
+        "documentation": {}
+    },
+    {
+        "label": "Base",
+        "importPath": "models.base",
+        "description": "models.base",
+        "isExtraImport": true,
+        "detail": "models.base",
+        "documentation": {}
+    },
+    {
+        "label": "Base",
+        "importPath": "models.base",
+        "description": "models.base",
+        "isExtraImport": true,
+        "detail": "models.base",
+        "documentation": {}
+    },
+    {
+        "label": "BaseModel",
+        "importPath": "pydantic",
+        "description": "pydantic",
+        "isExtraImport": true,
+        "detail": "pydantic",
+        "documentation": {}
+    },
+    {
+        "label": "BaseModel",
+        "importPath": "pydantic",
+        "description": "pydantic",
+        "isExtraImport": true,
+        "detail": "pydantic",
+        "documentation": {}
+    },
+    {
+        "label": "BaseModel",
+        "importPath": "pydantic",
+        "description": "pydantic",
+        "isExtraImport": true,
+        "detail": "pydantic",
+        "documentation": {}
+    },
+    {
+        "label": "uuid,",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "uuid.",
+        "description": "uuid.",
+        "detail": "uuid.",
+        "documentation": {}
+    },
+    {
+        "label": "User",
+        "importPath": "models.user",
+        "description": "models.user",
+        "isExtraImport": true,
+        "detail": "models.user",
+        "documentation": {}
+    },
+    {
+        "label": "UserCreate",
+        "importPath": "pydantic_schemas.user_create",
+        "description": "pydantic_schemas.user_create",
+        "isExtraImport": true,
+        "detail": "pydantic_schemas.user_create",
+        "documentation": {}
+    },
+    {
+        "label": "get_db",
+        "importPath": "database",
+        "description": "database",
+        "isExtraImport": true,
+        "detail": "database",
+        "documentation": {}
+    },
+    {
+        "label": "get_db",
+        "importPath": "database",
+        "description": "database",
+        "isExtraImport": true,
+        "detail": "database",
+        "documentation": {}
+    },
+    {
+        "label": "engine",
+        "importPath": "database",
+        "description": "database",
+        "isExtraImport": true,
+        "detail": "database",
+        "documentation": {}
+    },
+    {
+        "label": "UserLogin",
+        "importPath": "pydantic_schemas.user_login",
+        "description": "pydantic_schemas.user_login",
+        "isExtraImport": true,
+        "detail": "pydantic_schemas.user_login",
+        "documentation": {}
+    },
+    {
+        "label": "auth_middleware",
+        "importPath": "middleware.auth_iddleware",
+        "description": "middleware.auth_iddleware",
+        "isExtraImport": true,
+        "detail": "middleware.auth_iddleware",
+        "documentation": {}
+    },
+    {
+        "label": "auth_middleware",
+        "importPath": "middleware.auth_iddleware",
+        "description": "middleware.auth_iddleware",
+        "isExtraImport": true,
+        "detail": "middleware.auth_iddleware",
+        "documentation": {}
+    },
+    {
+        "label": "uuid",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "uuid",
+        "description": "uuid",
+        "detail": "uuid",
+        "documentation": {}
+    },
+    {
+        "label": "cloudinary",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "cloudinary",
+        "description": "cloudinary",
+        "detail": "cloudinary",
+        "documentation": {}
+    },
+    {
+        "label": "cloudinary.uploader",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "cloudinary.uploader",
+        "description": "cloudinary.uploader",
+        "detail": "cloudinary.uploader",
+        "documentation": {}
+    },
+    {
+        "label": "cloudinary_url",
+        "importPath": "cloudinary.utils",
+        "description": "cloudinary.utils",
+        "isExtraImport": true,
+        "detail": "cloudinary.utils",
+        "documentation": {}
+    },
+    {
+        "label": "Favorite",
+        "importPath": "models.favorite",
+        "description": "models.favorite",
+        "isExtraImport": true,
+        "detail": "models.favorite",
+        "documentation": {}
+    },
+    {
+        "label": "Song",
+        "importPath": "models.song",
+        "description": "models.song",
+        "isExtraImport": true,
+        "detail": "models.song",
+        "documentation": {}
+    },
+    {
+        "label": "FavoriteSong",
+        "importPath": "pydantic_schemas.favorite_song",
+        "description": "pydantic_schemas.favorite_song",
+        "isExtraImport": true,
+        "detail": "pydantic_schemas.favorite_song",
+        "documentation": {}
+    },
+    {
+        "label": "auth",
+        "importPath": "routes",
+        "description": "routes",
+        "isExtraImport": true,
+        "detail": "routes",
+        "documentation": {}
+    },
+    {
+        "label": "song",
+        "importPath": "routes",
+        "description": "routes",
+        "isExtraImport": true,
+        "detail": "routes",
+        "documentation": {}
+    },
+    {
+        "label": "auth_middleware",
+        "kind": 2,
+        "importPath": "middleware.auth_iddleware",
+        "description": "middleware.auth_iddleware",
+        "peekOfCode": "def auth_middleware(x_auth_token = Header()):\n    try:\n        #get token from header\n        if not x_auth_token:\n            raise HTTPException(401, 'No auth token, access denied!')\n        #decode te token\n        verified_token = jwt.decode(x_auth_token, 'password_key', algorithms=['HS256'])\n        if not verified_token:\n            raise HTTPException(401, 'Invalid token, access denied!')\n        #get the id from the token",
+        "detail": "middleware.auth_iddleware",
+        "documentation": {}
+    },
+    {
+        "label": "Base",
+        "kind": 5,
+        "importPath": "models.base",
+        "description": "models.base",
+        "peekOfCode": "Base = declarative_base()",
+        "detail": "models.base",
+        "documentation": {}
+    },
+    {
+        "label": "Favorite",
+        "kind": 6,
+        "importPath": "models.favorite",
+        "description": "models.favorite",
+        "peekOfCode": "class Favorite(Base):\n    __tablename__ = 'favorites'\n    id = Column(TEXT, primary_key=True)\n    song_id = Column(TEXT, ForeignKey(\"songs.id\"))\n    user_id = Column(TEXT, ForeignKey(\"users.id\"))\n    song = relationship(\"Song\")\n    user = relationship(\"User\", back_populates='favorites')",
+        "detail": "models.favorite",
+        "documentation": {}
+    },
+    {
+        "label": "Song",
+        "kind": 6,
+        "importPath": "models.song",
+        "description": "models.song",
+        "peekOfCode": "class Song(Base):\n    __tablename__ = 'songs'\n    id = Column(TEXT, primary_key=True)\n    artist = Column(VARCHAR(100))\n    name = Column(VARCHAR(100))\n    color = Column(VARCHAR(100))\n    url = Column(VARCHAR(1000))\n    thumbnail = Column(VARCHAR(1000))",
+        "detail": "models.song",
+        "documentation": {}
+    },
+    {
+        "label": "User",
+        "kind": 6,
+        "importPath": "models.user",
+        "description": "models.user",
+        "peekOfCode": "class User(Base):\n    __tablename__ = 'users'\n    id = Column(TEXT, primary_key=True)\n    name = Column(VARCHAR(100))\n    email = Column(VARCHAR(100))\n    password = Column(LargeBinary)\n    favorites = relationship(\"Favorite\", back_populates='user')",
+        "detail": "models.user",
+        "documentation": {}
+    },
+    {
+        "label": "FavoriteSong",
+        "kind": 6,
+        "importPath": "pydantic_schemas.favorite_song",
+        "description": "pydantic_schemas.favorite_song",
+        "peekOfCode": "class FavoriteSong(BaseModel):\n    song_id: str",
+        "detail": "pydantic_schemas.favorite_song",
+        "documentation": {}
+    },
+    {
+        "label": "UserCreate",
+        "kind": 6,
+        "importPath": "pydantic_schemas.user_create",
+        "description": "pydantic_schemas.user_create",
+        "peekOfCode": "class UserCreate(BaseModel):\n    name: str\n    email: str\n    password: str",
+        "detail": "pydantic_schemas.user_create",
+        "documentation": {}
+    },
+    {
+        "label": "UserLogin",
+        "kind": 6,
+        "importPath": "pydantic_schemas.user_login",
+        "description": "pydantic_schemas.user_login",
+        "peekOfCode": "class UserLogin(BaseModel):\n    email: str\n    password: str",
+        "detail": "pydantic_schemas.user_login",
+        "documentation": {}
+    },
+    {
+        "label": "signup_user",
+        "kind": 2,
+        "importPath": "routes.auth",
+        "description": "routes.auth",
+        "peekOfCode": "def signup_user(user: UserCreate, db: Session=Depends(get_db)):\n    #check if user exist in db\n    user_db = db.query(User).filter(User.email == user.email).first()\n    if  user_db:\n        raise HTTPException(400,'User with same  email already exist')\n    hash_pw = bcrypt.hashpw(user.password.encode('utf-8'), bcrypt.gensalt())\n    #add user to db\n    user_db = User(id=str(uuid.uuid4()), name=user.name, email=user.email, password=hash_pw)\n    db.add(user_db)\n    db.commit()",
+        "detail": "routes.auth",
+        "documentation": {}
+    },
+    {
+        "label": "login_user",
+        "kind": 2,
+        "importPath": "routes.auth",
+        "description": "routes.auth",
+        "peekOfCode": "def login_user(user: UserLogin, db: Session= Depends(get_db)):\n    #check if user with same email exist or not\n    user_db = db.query(User).filter(User.email == user.email).first()\n    if  not user_db:\n        raise HTTPException(400,'User does not exist, please signup first')\n   #password matching or not\n    is_match = bcrypt.checkpw(user.password.encode(), user_db.password)\n    if not is_match:\n        raise HTTPException(400,'Incorrect password!')\n    token = jwt.encode({",
+        "detail": "routes.auth",
+        "documentation": {}
+    },
+    {
+        "label": "get_user_data",
+        "kind": 2,
+        "importPath": "routes.auth",
+        "description": "routes.auth",
+        "peekOfCode": "def get_user_data(db: Session= Depends(get_db), user_dict =Depends(auth_middleware)):\n    #postgress database get the user\n    user = db.query(User).filter(User.id == user_dict['uid']).options(\n        joinedload(User.favorites)).first()\n    if not user:\n        raise HTTPException(404, 'User not found!')\n    return user",
+        "detail": "routes.auth",
+        "documentation": {}
+    },
+    {
+        "label": "router",
+        "kind": 5,
+        "importPath": "routes.auth",
+        "description": "routes.auth",
+        "peekOfCode": "router = APIRouter()\n@router.post('/signup', status_code=201 )\ndef signup_user(user: UserCreate, db: Session=Depends(get_db)):\n    #check if user exist in db\n    user_db = db.query(User).filter(User.email == user.email).first()\n    if  user_db:\n        raise HTTPException(400,'User with same  email already exist')\n    hash_pw = bcrypt.hashpw(user.password.encode('utf-8'), bcrypt.gensalt())\n    #add user to db\n    user_db = User(id=str(uuid.uuid4()), name=user.name, email=user.email, password=hash_pw)",
+        "detail": "routes.auth",
+        "documentation": {}
+    },
+    {
+        "label": "upload_song",
+        "kind": 2,
+        "importPath": "routes.song",
+        "description": "routes.song",
+        "peekOfCode": "def upload_song(song: UploadFile = File(...), \n                thumbnail: UploadFile= File(...),\n                artist: str = Form(...),\n                song_name: str = Form(...), hex_code: str = Form(...),\n                db: Session = Depends(get_db), user_dic = Depends(auth_middleware)):\n    song_id = str(uuid.uuid4())\n    song_res = cloudinary.uploader.upload(song.file, folder=f'songs/{song_id}', resource_type ='auto', )\n    thumbnail_res = cloudinary.uploader.upload(thumbnail.file, folder=f'songs/{song_id}', resource_type = 'image')\n    song_data = Song(id = song_id, artist=artist, name= song_name, url=song_res['url'],thumbnail=thumbnail_res['url'], color=hex_code)\n    db.add(song_data)",
+        "detail": "routes.song",
+        "documentation": {}
+    },
+    {
+        "label": "list_songs",
+        "kind": 2,
+        "importPath": "routes.song",
+        "description": "routes.song",
+        "peekOfCode": "def list_songs(db: Session=Depends(get_db), auth_dic = Depends(auth_middleware)):\n    songs = db.query(Song).all()\n    return songs\n@router.post('/favorite')\ndef favorite_song(\n    fav_song: FavoriteSong,\n    db: Session=Depends(get_db), auth_dic = Depends(auth_middleware), ):\n    #song already favorite\n    user_id = auth_dic['uid']\n    favorite = db.query(Favorite).filter(Favorite.song_id == fav_song.song_id, Favorite.user_id == user_id).first()",
+        "detail": "routes.song",
+        "documentation": {}
+    },
+    {
+        "label": "favorite_song",
+        "kind": 2,
+        "importPath": "routes.song",
+        "description": "routes.song",
+        "peekOfCode": "def favorite_song(\n    fav_song: FavoriteSong,\n    db: Session=Depends(get_db), auth_dic = Depends(auth_middleware), ):\n    #song already favorite\n    user_id = auth_dic['uid']\n    favorite = db.query(Favorite).filter(Favorite.song_id == fav_song.song_id, Favorite.user_id == user_id).first()\n    #if the song is favorite, unfavorite\n    if favorite:\n        db.delete(favorite)\n        db.commit()",
+        "detail": "routes.song",
+        "documentation": {}
+    },
+    {
+        "label": "list_songs",
+        "kind": 2,
+        "importPath": "routes.song",
+        "description": "routes.song",
+        "peekOfCode": "def list_songs(db: Session=Depends(get_db), auth_dic = Depends(auth_middleware)):\n    user_id = auth_dic['uid']\n    favorites = db.query(Favorite).filter(Favorite.user_id == user_id).options(\n        joinedload(Favorite.song)).all()\n    return favorites",
+        "detail": "routes.song",
+        "documentation": {}
+    },
+    {
+        "label": "router",
+        "kind": 5,
+        "importPath": "routes.song",
+        "description": "routes.song",
+        "peekOfCode": "router = APIRouter()\n# Configuration       \ncloudinary.config( \n    cloud_name = \"dauiqpfoi\", \n    api_key = \"447715929225754\", \n    api_secret = \"Phpr6lWMxuWPM5-oLcv7Jm_b_Sw\", # Click 'View API Keys' above to copy your API secret\n    secure=True\n)\n@router.post('/upload')\ndef upload_song(song: UploadFile = File(...), ",
+        "detail": "routes.song",
+        "documentation": {}
+    },
+    {
+        "label": "get_db",
+        "kind": 2,
+        "importPath": "database",
+        "description": "database",
+        "peekOfCode": "def get_db():\n    db = sessionLocal()\n    try:\n        yield db\n    finally:\n        db.close()",
+        "detail": "database",
+        "documentation": {}
+    },
+    {
+        "label": "DATABASE_URL",
+        "kind": 5,
+        "importPath": "database",
+        "description": "database",
+        "peekOfCode": "DATABASE_URL = 'postgresql://postgres:Amin2004.@localhost:5432/musicapp'\nengine = create_engine(DATABASE_URL)\nsessionLocal = sessionmaker(autocommit=False, autoflush=False, bind=engine)\ndef get_db():\n    db = sessionLocal()\n    try:\n        yield db\n    finally:\n        db.close()",
+        "detail": "database",
+        "documentation": {}
+    },
+    {
+        "label": "engine",
+        "kind": 5,
+        "importPath": "database",
+        "description": "database",
+        "peekOfCode": "engine = create_engine(DATABASE_URL)\nsessionLocal = sessionmaker(autocommit=False, autoflush=False, bind=engine)\ndef get_db():\n    db = sessionLocal()\n    try:\n        yield db\n    finally:\n        db.close()",
+        "detail": "database",
+        "documentation": {}
+    },
+    {
+        "label": "sessionLocal",
+        "kind": 5,
+        "importPath": "database",
+        "description": "database",
+        "peekOfCode": "sessionLocal = sessionmaker(autocommit=False, autoflush=False, bind=engine)\ndef get_db():\n    db = sessionLocal()\n    try:\n        yield db\n    finally:\n        db.close()",
+        "detail": "database",
+        "documentation": {}
+    },
+    {
+        "label": "app",
+        "kind": 5,
+        "importPath": "main",
+        "description": "main",
+        "peekOfCode": "app = FastAPI()\napp.include_router(auth.router, prefix='/auth')\napp.include_router(song.router, prefix= '/song')\nBase.metadata.create_all(engine)",
+        "detail": "main",
+        "documentation": {}
+    }
+]
